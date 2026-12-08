@@ -31,3 +31,6 @@ web/playwright-report/
 .vscode/
 .impeccable
 .DS_Store
+
+# Promo video: recordings, sources and renders stay on the owner's machine
+/assets/promo/

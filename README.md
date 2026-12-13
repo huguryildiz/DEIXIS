@@ -134,3 +134,9 @@ uv run pytest                        # model-free tests
 Connect a model and sources in Settings; keys go to the system keychain ([`providers.env.example`](providers.env.example) lists the names). Data lives in `~/Library/Application Support/DEIXIS` (or `DEIXIS_DATA_DIR`), never in the repository.
 
 License: [AGPL-3.0-or-later](LICENSE).
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146646.svg)](https://doi.org/10.5281/zenodo.25146646)
+
+Cite the [13 December 2026 snapshot](https://doi.org/10.5281/zenodo.25146647) to identify this exact archive. The [project DOI](https://doi.org/10.5281/zenodo.25146646) covers all versions.
